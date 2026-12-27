@@ -31,12 +31,12 @@
     overflow: hidden;
     box-sizing: border-box;
   ">
-    <!-- 遐蝶背景光影：幽紫斜射光束與星雲微光 -->
+    <!-- 遐蝶背景光影 -->
     <div style="position: absolute; top: -60px; right: -40px; width: 210px; height: 210px; background: radial-gradient(circle, rgba(168, 85, 247, 0.35) 0%, rgba(107, 33, 168, 0.12) 50%, rgba(0,0,0,0) 75%); pointer-events: none;"></div>
     <div style="position: absolute; bottom: -70px; left: -50px; width: 190px; height: 190px; background: radial-gradient(circle, rgba(192, 132, 252, 0.22) 0%, rgba(76, 29, 149, 0.08) 55%, rgba(0,0,0,0) 75%); pointer-events: none;"></div>
     <div style="position: absolute; top: -20%; left: 25%; width: 120px; height: 160%; background: linear-gradient(90deg, rgba(192,132,252,0) 0%, rgba(192,132,252,0.08) 50%, rgba(192,132,252,0) 100%); transform: rotate(28deg); pointer-events: none;"></div>
 
-    <!-- 右上角遐蝶專屬元素：發光紫色冥蝶群與星塵 SVG -->
+    <!-- 右上角遐蝶冥蝶 SVG -->
     <svg width="150" height="150" viewBox="0 0 160 160" style="position: absolute; top: -10px; right: -10px; pointer-events: none;">
       <defs>
         <linearGradient id="castoriceWing" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -50,7 +50,6 @@
         </filter>
       </defs>
 
-      <!-- 主冥蝶（右上飛舞） -->
       <g transform="translate(95, 48) rotate(-22)" filter="url(#butterflyGlow)" opacity="0.75">
         <path d="M0,0 C-18,-24 -42,-18 -36,4 C-32,16 -12,12 0,4 Z" fill="url(#castoriceWing)"/>
         <path d="M0,0 C18,-24 42,-18 36,4 C32,16 12,12 0,4 Z" fill="url(#castoriceWing)"/>
@@ -60,7 +59,6 @@
         <path d="M-1,-3 Q-6,-12 -10,-14 M1,-3 Q6,-12 10,-14" stroke="#e9d5ff" stroke-width="1" fill="none"/>
       </g>
 
-      <!-- 伴飛小冥蝶 -->
       <g transform="translate(52, 82) rotate(18) scale(0.55)" filter="url(#butterflyGlow)" opacity="0.55">
         <path d="M0,0 C-18,-24 -42,-18 -36,4 C-32,16 -12,12 0,4 Z" fill="url(#castoriceWing)"/>
         <path d="M0,0 C18,-24 42,-18 36,4 C32,16 12,12 0,4 Z" fill="url(#castoriceWing)"/>
@@ -68,19 +66,18 @@
         <path d="M0,4 C14,10 28,26 16,32 C6,36 2,20 0,8 Z" fill="url(#castoriceWing)"/>
       </g>
 
-      <!-- 星夜光點粒子 -->
       <circle cx="128" cy="22" r="2" fill="#f3e8ff" opacity="0.85"/>
       <circle cx="72" cy="28" r="1.5" fill="#d8b4fe" opacity="0.7"/>
       <circle cx="136" cy="85" r="1.8" fill="#e9d5ff" opacity="0.75"/>
       <circle cx="88" cy="108" r="1.2" fill="#c084fc" opacity="0.6"/>
     </svg>
 
-    <!-- 頂部冥蝶主題識別小標 -->
+    <!-- 頂部小標 -->
     <div style="display: inline-flex; align-items: center; gap: 6px; background: rgba(168, 85, 247, 0.18); border: 1px solid rgba(216, 180, 254, 0.35); padding: 3px 10px; border-radius: 6px; font-size: 10px; font-weight: 700; color: #e9d5ff; letter-spacing: 0.9px; margin-bottom: 14px; position: relative; z-index: 1;">
       <span>✦ CASTORICE · 冥蝶星夜領域</span>
     </div>
 
-    <!-- 上半部：Discord 徽章 + 伺服器名稱與即時人數 -->
+    <!-- 上半部：Discord 徽章 + 名稱與即時人數 -->
     <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; position: relative; z-index: 1;">
       <div style="display: flex; align-items: center; gap: 14px;">
         <div style="
@@ -123,7 +120,7 @@
     </div>
 
     <!-- 下半部：幽紫星輝漸層按鈕 -->
-    <a id="dc-invite-btn" href="https://discord.gg" target="_blank" rel="noopener noreferrer" style="
+    <a id="dc-invite-btn" href="https://discord.gg/quRFH87J4P" target="_blank" rel="noopener noreferrer" style="
       display: block; 
       width: 100%; 
       box-sizing: border-box;
