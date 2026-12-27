@@ -122,7 +122,7 @@
       </div>
     </div>
 
-    <!-- 下半部：幽紫星輝漸層按鈕 -->
+    <!-- 下半部：幽紫星輝漸層按鈕（已鎖死永久邀請連結，不會再被 API 蓋掉） -->
     <a id="dc-invite-btn" href="https://discord.gg/e6B6EpZyaR" target="_blank" rel="noopener noreferrer" style="
       display: block; 
       width: 100%; 
@@ -154,9 +154,6 @@
         }
         if (typeof data.presence_count === 'number') {
           document.getElementById('dc-online-count').textContent = `${data.presence_count} 位玩家在線上`;
-        }
-        if (data.instant_invite) {
-          document.getElementById('dc-invite-btn').href = data.instant_invite;
         }
       })
       .catch(() => {
