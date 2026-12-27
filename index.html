@@ -1,151 +1,168 @@
-<!-- ±YÃa¡G¬PªÆÅK¹D ¹I½º¡]Castorice¡^¬P©]­ß½º¥DÃD Discord ÁÜ½Ð¥d -->
-<div style="
-  max-width: 390px; 
-  margin: 20px auto; 
-  background: linear-gradient(135deg, #090612 0%, #170e29 48%, #261445 100%);
-  border: 1px solid rgba(192, 132, 252, 0.4);
-  border-radius: 18px; 
-  padding: 24px; 
-  color: #f5f3ff; 
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; 
-  box-shadow: 0 16px 40px rgba(7, 4, 18, 0.8), inset 0 0 28px rgba(147, 51, 234, 0.25);
-  position: relative;
-  overflow: hidden;
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>éŠæˆ²ç¶œåˆäº¤æµç¾¤ Â· Discord é‚€è«‹</title>
+</head>
+<body style="
+  margin: 0; 
+  min-height: 100vh; 
+  background: radial-gradient(circle at top, #1a1033 0%, #07050f 100%); 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  padding: 20px; 
+  box-sizing: border-box;
 ">
-  <!-- ¹I½º­I´º¥ú¼v¡G«Õµµ±×®g¥ú§ô»P¬P¶³·L¥ú -->
-  <div style="position: absolute; top: -60px; right: -40px; width: 210px; height: 210px; background: radial-gradient(circle, rgba(168, 85, 247, 0.35) 0%, rgba(107, 33, 168, 0.12) 50%, rgba(0,0,0,0) 75%); pointer-events: none;"></div>
-  <div style="position: absolute; bottom: -70px; left: -50px; width: 190px; height: 190px; background: radial-gradient(circle, rgba(192, 132, 252, 0.22) 0%, rgba(76, 29, 149, 0.08) 55%, rgba(0,0,0,0) 75%); pointer-events: none;"></div>
-  <div style="position: absolute; top: -20%; left: 25%; width: 120px; height: 160%; background: linear-gradient(90deg, rgba(192,132,252,0) 0%, rgba(192,132,252,0.08) 50%, rgba(192,132,252,0) 100%); transform: rotate(28deg); pointer-events: none;"></div>
 
-  <!-- ¥k¤W¨¤¹I½º±MÄÝ¤¸¯À¡Gµo¥úµµ¦â­ß½º¸s»P¬P¹Ð SVG -->
-  <svg width="150" height="150" viewBox="0 0 160 160" style="position: absolute; top: -10px; right: -10px; pointer-events: none;">
-    <defs>
-      <linearGradient id="castoriceWing" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#f3e8ff" stop-opacity="0.9"/>
-        <stop offset="50%" stop-color="#c084fc" stop-opacity="0.7"/>
-        <stop offset="100%" stop-color="#7e22ce" stop-opacity="0.3"/>
-      </linearGradient>
-      <filter id="butterflyGlow" x="-30%" y="-30%" width="160%" height="160%">
-        <feGaussianBlur stdDeviation="3" result="blur" />
-        <feComposite in="SourceGraphic" in2="blur" operator="over" />
-      </filter>
-    </defs>
+  <!-- å´©å£žï¼šæ˜Ÿç©¹éµé“ éè¶ï¼ˆCastoriceï¼‰æ˜Ÿå¤œå†¥è¶ä¸»é¡Œ Discord é‚€è«‹å¡ -->
+  <div style="
+    width: 100%;
+    max-width: 390px; 
+    background: linear-gradient(135deg, #090612 0%, #170e29 48%, #261445 100%);
+    border: 1px solid rgba(192, 132, 252, 0.4);
+    border-radius: 18px; 
+    padding: 24px; 
+    color: #f5f3ff; 
+    font-family: 'Microsoft JhengHei', 'PingFang TC', 'Segoe UI', system-ui, sans-serif; 
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), inset 0 0 28px rgba(147, 51, 234, 0.25);
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+  ">
+    <!-- éè¶èƒŒæ™¯å…‰å½±ï¼šå¹½ç´«æ–œå°„å…‰æŸèˆ‡æ˜Ÿé›²å¾®å…‰ -->
+    <div style="position: absolute; top: -60px; right: -40px; width: 210px; height: 210px; background: radial-gradient(circle, rgba(168, 85, 247, 0.35) 0%, rgba(107, 33, 168, 0.12) 50%, rgba(0,0,0,0) 75%); pointer-events: none;"></div>
+    <div style="position: absolute; bottom: -70px; left: -50px; width: 190px; height: 190px; background: radial-gradient(circle, rgba(192, 132, 252, 0.22) 0%, rgba(76, 29, 149, 0.08) 55%, rgba(0,0,0,0) 75%); pointer-events: none;"></div>
+    <div style="position: absolute; top: -20%; left: 25%; width: 120px; height: 160%; background: linear-gradient(90deg, rgba(192,132,252,0) 0%, rgba(192,132,252,0.08) 50%, rgba(192,132,252,0) 100%); transform: rotate(28deg); pointer-events: none;"></div>
 
-    <!-- ¥D­ß½º¡]¥k¤W­¸»R¡^ -->
-    <g transform="translate(95, 48) rotate(-22)" filter="url(#butterflyGlow)" opacity="0.75">
-      <!-- ¥ª¤W¯Í -->
-      <path d="M0,0 C-18,-24 -42,-18 -36,4 C-32,16 -12,12 0,4 Z" fill="url(#castoriceWing)"/>
-      <!-- ¥k¤W¯Í -->
-      <path d="M0,0 C18,-24 42,-18 36,4 C32,16 12,12 0,4 Z" fill="url(#castoriceWing)"/>
-      <!-- ¥ª¤U¯Í -->
-      <path d="M0,4 C-14,10 -28,26 -16,32 C-6,36 -2,20 0,8 Z" fill="url(#castoriceWing)" opacity="0.85"/>
-      <!-- ¥k¤U¯Í -->
-      <path d="M0,4 C14,10 28,26 16,32 C6,36 2,20 0,8 Z" fill="url(#castoriceWing)" opacity="0.85"/>
-      <!-- ½º¨­»PÄ²¨¤ -->
-      <ellipse cx="0" cy="6" rx="1.8" ry="10" fill="#faf5ff"/>
-      <path d="M-1,-3 Q-6,-12 -10,-14 M1,-3 Q6,-12 10,-14" stroke="#e9d5ff" stroke-width="1" fill="none"/>
-    </g>
+    <!-- å³ä¸Šè§’éè¶å°ˆå±¬å…ƒç´ ï¼šç™¼å…‰ç´«è‰²å†¥è¶ç¾¤èˆ‡æ˜Ÿå¡µ SVG -->
+    <svg width="150" height="150" viewBox="0 0 160 160" style="position: absolute; top: -10px; right: -10px; pointer-events: none;">
+      <defs>
+        <linearGradient id="castoriceWing" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f3e8ff" stop-opacity="0.9"/>
+          <stop offset="50%" stop-color="#c084fc" stop-opacity="0.7"/>
+          <stop offset="100%" stop-color="#7e22ce" stop-opacity="0.3"/>
+        </linearGradient>
+        <filter id="butterflyGlow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="3" result="blur" />
+          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+      </defs>
 
-    <!-- ¦ñ­¸¤p­ß½º¡]¥ª¤U°¾¤¤¡^ -->
-    <g transform="translate(52, 82) rotate(18) scale(0.55)" filter="url(#butterflyGlow)" opacity="0.55">
-      <path d="M0,0 C-18,-24 -42,-18 -36,4 C-32,16 -12,12 0,4 Z" fill="url(#castoriceWing)"/>
-      <path d="M0,0 C18,-24 42,-18 36,4 C32,16 12,12 0,4 Z" fill="url(#castoriceWing)"/>
-      <path d="M0,4 C-14,10 -28,26 -16,32 C-6,36 -2,20 0,8 Z" fill="url(#castoriceWing)"/>
-      <path d="M0,4 C14,10 28,26 16,32 C6,36 2,20 0,8 Z" fill="url(#castoriceWing)"/>
-    </g>
+      <!-- ä¸»å†¥è¶ï¼ˆå³ä¸Šé£›èˆžï¼‰ -->
+      <g transform="translate(95, 48) rotate(-22)" filter="url(#butterflyGlow)" opacity="0.75">
+        <path d="M0,0 C-18,-24 -42,-18 -36,4 C-32,16 -12,12 0,4 Z" fill="url(#castoriceWing)"/>
+        <path d="M0,0 C18,-24 42,-18 36,4 C32,16 12,12 0,4 Z" fill="url(#castoriceWing)"/>
+        <path d="M0,4 C-14,10 -28,26 -16,32 C-6,36 -2,20 0,8 Z" fill="url(#castoriceWing)" opacity="0.85"/>
+        <path d="M0,4 C14,10 28,26 16,32 C6,36 2,20 0,8 Z" fill="url(#castoriceWing)" opacity="0.85"/>
+        <ellipse cx="0" cy="6" rx="1.8" ry="10" fill="#faf5ff"/>
+        <path d="M-1,-3 Q-6,-12 -10,-14 M1,-3 Q6,-12 10,-14" stroke="#e9d5ff" stroke-width="1" fill="none"/>
+      </g>
 
-    <!-- ¬P©]¥úÂI²É¤l -->
-    <circle cx="128" cy="22" r="2" fill="#f3e8ff" opacity="0.85"/>
-    <circle cx="72" cy="28" r="1.5" fill="#d8b4fe" opacity="0.7"/>
-    <circle cx="136" cy="85" r="1.8" fill="#e9d5ff" opacity="0.75"/>
-    <circle cx="88" cy="108" r="1.2" fill="#c084fc" opacity="0.6"/>
-  </svg>
+      <!-- ä¼´é£›å°å†¥è¶ -->
+      <g transform="translate(52, 82) rotate(18) scale(0.55)" filter="url(#butterflyGlow)" opacity="0.55">
+        <path d="M0,0 C-18,-24 -42,-18 -36,4 C-32,16 -12,12 0,4 Z" fill="url(#castoriceWing)"/>
+        <path d="M0,0 C18,-24 42,-18 36,4 C32,16 12,12 0,4 Z" fill="url(#castoriceWing)"/>
+        <path d="M0,4 C-14,10 -28,26 -16,32 C-6,36 -2,20 0,8 Z" fill="url(#castoriceWing)"/>
+        <path d="M0,4 C14,10 28,26 16,32 C6,36 2,20 0,8 Z" fill="url(#castoriceWing)"/>
+      </g>
 
-  <!-- ³»³¡­ß½º¥DÃDÃÑ§O¤p¼Ð -->
-  <div style="display: inline-flex; align-items: center; gap: 6px; background: rgba(168, 85, 247, 0.18); border: 1px solid rgba(216, 180, 254, 0.35); padding: 3px 10px; border-radius: 6px; font-size: 10px; font-weight: 700; color: #e9d5ff; letter-spacing: 0.9px; margin-bottom: 14px; position: relative; z-index: 1;">
-    <span>? CASTORICE ¡P ­ß½º¬P©]»â°ì</span>
-  </div>
+      <!-- æ˜Ÿå¤œå…‰é»žç²’å­ -->
+      <circle cx="128" cy="22" r="2" fill="#f3e8ff" opacity="0.85"/>
+      <circle cx="72" cy="28" r="1.5" fill="#d8b4fe" opacity="0.7"/>
+      <circle cx="136" cy="85" r="1.8" fill="#e9d5ff" opacity="0.75"/>
+      <circle cx="88" cy="108" r="1.2" fill="#c084fc" opacity="0.6"/>
+    </svg>
 
-  <!-- ¤W¥b³¡¡GDiscord À²³¹ + ¦øªA¾¹¦WºÙ»P§Y®É¤H¼Æ -->
-  <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; position: relative; z-index: 1;">
-    <div style="display: flex; align-items: center; gap: 14px;">
-      <!-- «Õµµ»È¥ú Discord ¹Ï¥Ü®Ø -->
-      <div style="
-        width: 48px; 
-        height: 48px; 
-        border-radius: 13px; 
-        background: linear-gradient(135deg, #3b1c6e 0%, #6b21a8 100%); 
-        border: 1px solid rgba(233, 213, 255, 0.55);
-        display: flex; 
-        align-items: center; 
-        justify-content: center; 
-        box-shadow: 0 0 18px rgba(168, 85, 247, 0.45);
-      ">
-        <svg width="26" height="26" viewBox="0 0 127.14 96.36" fill="#faf5ff">
-          <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
-        </svg>
-      </div>
-      <div>
-        <div id="dc-server-name" style="font-size: 17px; font-weight: 700; letter-spacing: 0.3px; color: #faf5ff; text-shadow: 0 2px 10px rgba(168, 85, 247, 0.4);">¹CÀ¸ºî¦X¥æ¬y¸s</div>
-        <div style="font-size: 13px; color: #d8b4fe; display: flex; align-items: center; gap: 6px; margin-top: 4px; font-weight: 500;">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #4ade80; border-radius: 50%; box-shadow: 0 0 8px #4ade80;"></span>
-          <span id="dc-online-count">Åª¨ú½u¤W¤H¼Æ¤¤...</span>
+    <!-- é ‚éƒ¨å†¥è¶ä¸»é¡Œè­˜åˆ¥å°æ¨™ -->
+    <div style="display: inline-flex; align-items: center; gap: 6px; background: rgba(168, 85, 247, 0.18); border: 1px solid rgba(216, 180, 254, 0.35); padding: 3px 10px; border-radius: 6px; font-size: 10px; font-weight: 700; color: #e9d5ff; letter-spacing: 0.9px; margin-bottom: 14px; position: relative; z-index: 1;">
+      <span>âœ¦ CASTORICE Â· å†¥è¶æ˜Ÿå¤œé ˜åŸŸ</span>
+    </div>
+
+    <!-- ä¸ŠåŠéƒ¨ï¼šDiscord å¾½ç«  + ä¼ºæœå™¨åç¨±èˆ‡å³æ™‚äººæ•¸ -->
+    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; position: relative; z-index: 1;">
+      <div style="display: flex; align-items: center; gap: 14px;">
+        <div style="
+          width: 48px; 
+          height: 48px; 
+          border-radius: 13px; 
+          background: linear-gradient(135deg, #3b1c6e 0%, #6b21a8 100%); 
+          border: 1px solid rgba(233, 213, 255, 0.55);
+          display: flex; 
+          align-items: center; 
+          justify-content: center; 
+          box-shadow: 0 0 18px rgba(168, 85, 247, 0.45);
+          flex-shrink: 0;
+        ">
+          <svg width="26" height="26" viewBox="0 0 127.14 96.36" fill="#faf5ff">
+            <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
+          </svg>
+        </div>
+        <div>
+          <div id="dc-server-name" style="font-size: 17px; font-weight: 700; letter-spacing: 0.3px; color: #faf5ff; text-shadow: 0 2px 10px rgba(168, 85, 247, 0.4);">éŠæˆ²ç¶œåˆäº¤æµç¾¤</div>
+          <div style="font-size: 13px; color: #d8b4fe; display: flex; align-items: center; gap: 6px; margin-top: 4px; font-weight: 500;">
+            <span style="display: inline-block; width: 8px; height: 8px; background: #4ade80; border-radius: 50%; box-shadow: 0 0 8px #4ade80;"></span>
+            <span id="dc-online-count">è®€å–ç·šä¸Šäººæ•¸ä¸­...</span>
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- ¤¤¶¡³¡¡G¼öªù¹CÀ¸¼ÐÅÒ¡]·tµµ¥b³z©ú¬P©]½¦Ån¡^ -->
-  <div style="margin-bottom: 20px; position: relative; z-index: 1;">
-    <div style="font-size: 11px; font-weight: 600; color: #c084fc; margin-bottom: 8px; letter-spacing: 0.8px;">±`¾n¹Cª±»â°ì</div>
-    <div style="display: flex; flex-wrap: wrap; gap: 6px;">
-      <span style="background: rgba(168, 85, 247, 0.22); border: 1px solid rgba(216, 180, 254, 0.4); padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; color: #f3e8ff;">±YÃa¡G¬PªÆÅK¹D</span>
-      <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">½«ÂÅÀÉ®× Blue Archive</span>
-      <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">µ´°Ï¹s ZZZ</span>
-      <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">»ï¼é / ²×¥½¦a</span>
-      <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">¤T¨¤¬w¦æ°Ê / ­ì¯«</span>
-      <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">CS2 / VALORANT</span>
+    <!-- ä¸­é–“éƒ¨ï¼šç†±é–€éŠæˆ²æ¨™ç±¤ -->
+    <div style="margin-bottom: 20px; position: relative; z-index: 1;">
+      <div style="font-size: 11px; font-weight: 600; color: #c084fc; margin-bottom: 8px; letter-spacing: 0.8px;">å¸¸é§éŠçŽ©é ˜åŸŸ</div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+        <span style="background: rgba(168, 85, 247, 0.22); border: 1px solid rgba(216, 180, 254, 0.4); padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; color: #f3e8ff;">å´©å£žï¼šæ˜Ÿç©¹éµé“</span>
+        <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">è”šè—æª”æ¡ˆ Blue Archive</span>
+        <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">çµ•å€é›¶ ZZZ</span>
+        <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">é³´æ½® / çµ‚æœ«åœ°</span>
+        <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">ä¸‰è§’æ´²è¡Œå‹• / åŽŸç¥ž</span>
+        <span style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 10px; border-radius: 20px; font-size: 12px; color: #e9d5ff;">CS2 / VALORANT</span>
+      </div>
     </div>
+
+    <!-- ä¸‹åŠéƒ¨ï¼šå¹½ç´«æ˜Ÿè¼æ¼¸å±¤æŒ‰éˆ• -->
+    <a id="dc-invite-btn" href="https://discord.gg" target="_blank" rel="noopener noreferrer" style="
+      display: block; 
+      width: 100%; 
+      box-sizing: border-box;
+      text-align: center; 
+      background: linear-gradient(90deg, #6d28d9 0%, #9333ea 50%, #a855f7 100%); 
+      border: 1px solid rgba(243, 232, 255, 0.45);
+      color: #ffffff; 
+      text-decoration: none; 
+      padding: 12px 0; 
+      border-radius: 12px; 
+      font-size: 14px; 
+      font-weight: 600; 
+      letter-spacing: 0.6px;
+      box-shadow: 0 6px 22px rgba(147, 51, 234, 0.45);
+      position: relative;
+      z-index: 1;
+    ">
+      ç«‹å³åŠ å…¥èªžéŸ³èˆ‡çµ„éšŠ
+    </a>
   </div>
 
-  <!-- ¤U¥b³¡¡G«Õµµ¬P½÷º¥¼h«ö¶s¡]¤w«O¯d§Aªº¯u¹êÁÜ½Ð³sµ²¡^ -->
-  <a id="dc-invite-btn" href="https://discord.gg/quRFH87J4P" target="_blank" rel="noopener noreferrer" style="
-    display: block; 
-    width: 100%; 
-    box-sizing: border-box;
-    text-align: center; 
-    background: linear-gradient(90deg, #6d28d9 0%, #9333ea 50%, #a855f7 100%); 
-    border: 1px solid rgba(243, 232, 255, 0.45);
-    color: #ffffff; 
-    text-decoration: none; 
-    padding: 12px 0; 
-    border-radius: 12px; 
-    font-size: 14px; 
-    font-weight: 600; 
-    letter-spacing: 0.6px;
-    box-shadow: 0 6px 22px rgba(147, 51, 234, 0.45);
-    position: relative;
-    z-index: 1;
-  ">
-    ¥ß§Y¥[¤J»y­µ»P²Õ¶¤
-  </a>
-</div>
+  <script>
+    fetch('https://discord.com')
+      .then(res => res.json())
+      .then(data => {
+        if (data.name) {
+          document.getElementById('dc-server-name').textContent = data.name;
+        }
+        if (typeof data.presence_count === 'number') {
+          document.getElementById('dc-online-count').textContent = `${data.presence_count} ä½çŽ©å®¶åœ¨ç·šä¸Š`;
+        }
+        if (data.instant_invite) {
+          document.getElementById('dc-invite-btn').href = data.instant_invite;
+        }
+      })
+      .catch(() => {
+        document.getElementById('dc-online-count').textContent = 'æ­¡è¿ŽåŠ å…¥ä¸€èµ·é–‹é»‘';
+      });
+  </script>
 
-<script>
-  fetch('https://discord.com')
-    .then(res => res.json())
-    .then(data => {
-      if (data.name) {
-        document.getElementById('dc-server-name').textContent = data.name;
-      }
-      if (typeof data.presence_count === 'number') {
-        document.getElementById('dc-online-count').textContent = `${data.presence_count} ¦ìª±®a¦b½u¤W`;
-      }
-      if (data.instant_invite) {
-        document.getElementById('dc-invite-btn').href = data.instant_invite;
-      }
-    })
-    .catch(() => {
-      document.getElementById('dc-online-count').textContent = 'Åwªï¥[¤J¤@°_¶}¶Â';
-    });
-</script>
+</body>
+</html>
